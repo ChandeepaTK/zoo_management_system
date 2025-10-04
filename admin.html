@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Zoo Parc zoological park</title>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-bar">
+            <h1 class="title">Zoo<span>Parc</span></h1>
+            <p>The Zoo Parc</p>
+            <ul class="menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="program.html">PROGRAMS</a></li>
+                <li><a href="exclusive_program.php">EXCLUSIVE PROGRAM</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+                <li><a href="logout.php">LOG OUT</a></li>
+            </ul>
+        </div>
+        <div class="manage-programs">
+             <h2>Manage program</h2>
+        <div class="admin-container">
+            <div class="admin">
+                <form id="program-Form" action="insert.php" method="POST">
+                    <label for="program name">program name</label>
+                    <input type="text" id="program name" name="program_name">
+                    <label for="program-date">Program Date</label>
+                    <input type="date" id="program-date" name="program_date" required>
+                    <label for="program-date">description</label>
+                    <textarea id="program-description" name="program_description" required></textarea>
+                    <button type="submit" id="add program">add program</button>
+                </form>
+            </div>
+            <div class="admin">
+                <form id="program-Form" action="update.php" method="POST">
+                    <label for="id">ID :</label>
+                    <input type="text" name="id" id="id">
+                    <label for="program name">program name</label>
+                    <input type="text" id="program name" name="program_name">
+                    <label for="program-date">Program Date</label>
+                    <input type="date" id="program-date" name="program_date" required>
+                    <label for="program-date">description</label>
+                    <textarea id="program-description" name="program_description" required></textarea>
+                    <button type="submit" id="add program">edit program</button>
+                </form>
+            </div>
+            <div class="admin">
+                <form id="program-Form" action="delete.php" method="get">
+                    <label for="program name">ID :</label>
+                    <input type="text" name="id" id="id">
+                    <button type="submit" id="add program"> delete program</button>
+                </form>
+            </div>
+
+        
+    </body>
+    </html>

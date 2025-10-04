@@ -1,0 +1,80 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Host: 127.0.0.1:3306
+-- Generation Time: Aug 27, 2024 at 04:51 PM
+-- Server version: 8.2.0
+-- PHP Version: 8.2.13
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+--
+-- Database: `zooparc`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `program`
+--
+
+DROP TABLE IF EXISTS `program`;
+CREATE TABLE IF NOT EXISTS `program` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `program_name` varchar(255) NOT NULL,
+  `program_date` date NOT NULL,
+  `program_description` varchar(400) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `program`
+--
+
+INSERT INTO `program` (`id`, `program_name`, `program_date`, `program_description`) VALUES
+(1, 'lions feeding', '2024-09-11', 'Exclusive members can safely feed tame lions at the zoo, ensuring a unique, harm-free experience. This special activity is designed to be both thrilling and safe for all participants.'),
+(2, 'Aquarium Careers', '2024-09-06', 'These post-secondary programs prepare you for animal care roles, from keepers to curators. Some are affiliated with AZA-accredited zoos1'),
+(3, 'Zoo Academy', '2024-09-15', 'The Cincinnati Zoo Academy offers a college preparatory program with hands-on lab experiences in animal care, horticulture, and science'),
+(4, 'Zoology Majors', '2024-09-07', 'Focus on science fields like animal science, zoology, biology, ecology, or conservation science'),
+(5, 'Discounts on Food, Drinks, and Merchandise', '2024-08-01', 'we are offer members-only access to the zoo grounds during special early hours. Explore the exhibits without the crowds!'),
+(6, 'Member-Only Workshops', '2024-09-27', 'Participate in workshops on topics like wildlife photography, gardening, or animal enrichment.'),
+(7, 'Zoo Camps for Members’ Kids', '2024-08-13', 'we are offer special camps for members’ children. Kids learn about animals, conservation, and have fun exploring the zoo.'),
+(8, 'Environmental Enrichment Programs', '2024-08-18', 'Enrichment gives animals creative outlets for physical activity and mental exercise. It includes puzzle feeders, climbing structures, and training sessions3'),
+(9, 'major event', '2024-08-26', 'Look out for events like Plein Air Art Day, where members can create zoo-inspired masterpieces with provided art materials'),
+(10, 'Smithsonian’s National Zoo', '2024-09-03', 'Don’t miss Boo at the Zoo, a beloved Halloween event with family-friendly fun and sponsored by Mars Wrigley Confectionery');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `register1`
+--
+
+DROP TABLE IF EXISTS `register1`;
+CREATE TABLE IF NOT EXISTS `register1` (
+  `username` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `password` varchar(50) NOT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `register1`
+--
+
+INSERT INTO `register1` (`username`, `email`, `password`) VALUES
+('chandeepa', 'admin@gmail.com', 'ctkadmin123'),
+('tharith', 'admin@gmail.com', 'tharithadmin123'),
+('pavith', 'pavith@gmail.com', 'pavith123'),
+('ushan', 'ushan@gmail.com', 'ushan123'),
+('niranjan', 'niranjan1234@gmail.com', 'nira123'),
+('nadeera', 'nadee1@gmail.com', 'nadee123'),
+('salila', 'salila@gmail.com', 'salila1234567'),
+('kaveesha', 'kaveesha1@gmail.com', 'kk12we'),
+('yasith', 'yasith@gmail.com', '123yasith'),
+('malith', 'malith@gmail.com', 'maliya445'),
+('nimhan', 'nim@gmail.com', ' imnim456'),
+('kalhara', 'kalhara@gmail.com', 'kalharak12'),
+('achintha', 'achintha22@gmail.com', 'achiyah11');
+COMMIT;

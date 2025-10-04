@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Parc Zoological Park</title>
+    <link rel="stylesheet" href="style.css">  
+    <script src="register.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-bar">
+            <h1 class="title">Zoo<span>Parc</span></h1>
+            <ul class="menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="program.html">PROGRAM</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="food_outlet.html">FOODS</a></li>
+                <li><a href="abt.html">ABOUT US</a></li>
+                <li><a href="pro.html">PROMO</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+            </ul>
+        </div>
+        <div class="register">
+            <h2>Member Register</h2>
+            <div class="reg-container">
+                <div class="form">
+                    <form id="registerForm">
+                        <label for="registerUsername">Username:</label>
+                        <input type="text" id="registerUsername" name="username" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+                        <div class="submit">
+                            <input type="submit" value="Sign Up" id="submit"><br><br>
+                            <input type="reset" value="Reset" id="reset"><br><br>
+                        </div>
+                        <div class="container_signin">
+                            <p>Already have an account? <a href="login.html" id="signin">Sign in</a>.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
